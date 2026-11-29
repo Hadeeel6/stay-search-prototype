@@ -35,6 +35,8 @@ Open http://localhost:4173/index.html. The map needs an internet connection (Map
 ## Files
 
 - `stay-search/`: the page (`index.html`, `styles.css`, `app.js`) and its assets. Image sources are listed in `stay-search/assets/PROVENANCE.md`.
+- `web/`: a React workspace with the design stack (shadcn/ui on Tailwind v4 with Base UI, Motion, Recharts, visx, Lucide). The live page does not use it yet. See `web/README.md`.
+- `.mcp.json`: project MCP servers for Claude Code (shadcn and 21st.dev Magic).
 - `PRODUCT.md`: who it's for and what it must do.
 - `DESIGN.md` and `.impeccable/design.json`: the design system the page follows.
 
